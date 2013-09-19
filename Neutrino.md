@@ -1,4 +1,3 @@
-
 ## What Neutrino can do
 
 Everything is image.<br>
@@ -14,8 +13,17 @@ The need of fast prototyping -- i.e. the ability of writing your on code snippet
 This exposes every data structure and already implemented method to the python thread, enabling the user to create macros or access data for his/her own analysis functions.
 
 In summary:
-* load images from standard or less standard file formats
+* load multiple images from standard or less standard file formats
+* explore the image (magnification, colormaps, rectilinear and curvilinear lineouts)
+* perform complex calculations involving one or more image; already included tools are 2d-wavelet for interferogram analysis and VISAR analysis (both relevant for plasma physics); calculation capabilities can be expanded by C++ plugins or Python scripts
+* export results to standard or proprietary formats, including vectorial (svg, pdf) for fast data presentation
 
 ## What Neutrino can't do (yet)
 
+* Direct data acquisition from devices (is expected to come from Python::ctypes, to overcome limitations of proprietary drivers; from the internals point of view, Neutrino is datastream-ready)
+* Easier operations between matrices (practical use still missing)
+
+
 ## What Neutrino won't (ever) do
+
+* _dumno_
