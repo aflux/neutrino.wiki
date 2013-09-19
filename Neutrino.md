@@ -1,4 +1,4 @@
-## What Neutrino can do
+### What Neutrino can do
 
 Everything is image.<br>
 The space of parameters of a function, the raw data from experimental acquisition, the results from a complex operation involving multiple channels in an experiment. In many cases results or hypothesis can be represented by means of 2-dimensional datasets. A 2-dimensional dataset can be regarded as an _image_.
@@ -18,12 +18,12 @@ In summary:
 * perform complex calculations involving one or more image; already included tools are 2d-wavelet for interferogram analysis and VISAR analysis (both relevant for plasma physics); calculation capabilities can be expanded by C++ plugins or Python scripts
 * export results to standard or proprietary formats, including vectorial (svg, pdf) for fast data presentation
 
-## What Neutrino can't do (yet)
+### What Neutrino can't do (yet)
 
 * Direct data acquisition from devices (is expected to come from Python::ctypes, to overcome limitations of proprietary drivers; from the internals point of view, Neutrino is datastream-ready)
 * Easier operations between matrices (practical use still missing)
 
 
-## What Neutrino won't (ever) do
+### What Neutrino won't (ever) do
 
 * _dumno_
