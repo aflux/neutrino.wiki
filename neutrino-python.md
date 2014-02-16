@@ -19,7 +19,7 @@ import signal
 signal.signal(signal.SIGINT, signal.SIG_DFL)
 a = QtGui.QApplication(sys.argv)
 n = pn.neutrino()
-
+```
 
 ### Methods
 
