@@ -18,6 +18,9 @@ import sys
 import signal
 signal.signal(signal.SIGINT, signal.SIG_DFL)
 a = QtGui.QApplication(sys.argv)
-n = pn.neutrino()
-```
+n = pn.neutrino()```
+
+### Methods
+In order to interact with the neutrino session:
+1. slots can be directly called as methods of the instantiated object. See [neutrino.h](https://github.com/aflux/neutrino/blob/master/src/neutrino.h)
 
