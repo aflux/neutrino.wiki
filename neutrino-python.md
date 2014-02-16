@@ -24,5 +24,10 @@ n = pn.neutrino()
 ### Methods
 
 In order to interact with the neutrino session:
-1. slots can be directly called as methods of the instantiated object. See [neutrino.h](https://github.com/aflux/neutrino/blob/master/src/neutrino.h)
+
+1. slots can be directly called as methods of the instantiated object. See [neutrino.h](https://github.com/aflux/neutrino/blob/master/src/neutrino.h). For example:
+
+```
+n.fileOpen("myfile")
+```
 
