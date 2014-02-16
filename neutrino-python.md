@@ -1,4 +1,3 @@
-
 Neutrino can be loaded as a Python module in an existing python session. The construction of the main module builds a new neutrino instance that can be controlled via python.
 
 This opens the possibility to have python scripts interacting with the neutrino session. Two main goals are:
@@ -11,7 +10,7 @@ This opens the possibility to have python scripts interacting with the neutrino 
 
 Neutrino must be constructed on a qApplication:
 
-`
+```
 from PyQt4 import QtCore, QtGui, uic
 import PyNeutrino as pn
 import sys
@@ -20,5 +19,5 @@ import signal
 signal.signal(signal.SIGINT, signal.SIG_DFL)
 a = QtGui.QApplication(sys.argv)
 n = pn.neutrino()
-`
+```
 
