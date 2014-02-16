@@ -10,7 +10,7 @@ This opens the possibility to have python scripts interacting with the neutrino 
 
 Neutrino must be constructed on a qApplication:
 
-```
+```python
 from PyQt4 import QtCore, QtGui, uic
 import PyNeutrino as pn
 import sys
