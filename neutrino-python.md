@@ -6,5 +6,5 @@ This opens the possibility to have python scripts interacting with the neutrino 
 
 * use neutrino to extend functionalities in python, for example for image visualization and with neutrino calculation procedures
 
-For further details see tutorials in [phyzicist](https://github.com/phyzicist/wiktest/wiki)'s wiki
+For further details see tutorials in [phyzicist](https://github.com/phyzicist/wiktest/wiki)'s wiki.
 
