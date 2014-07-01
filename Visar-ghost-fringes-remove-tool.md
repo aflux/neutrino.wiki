@@ -11,5 +11,13 @@ Now the workflow is like this:
 
 2) choose the "thickness" of the ghost and the signal. This is the "correleation" of the fringes. It is usually high for the ghost (which are usually straight) and small for the real signal hided by the ghosts.
 
-3) choose an angle for the filter. Pay attention that this angle must reflect the orientation of your signal fringes it it usually something like 50-70˚
+3) choose an angle for the filter. Pay attention that this angle must reflect the orientation of your signal fringes it it usually something like 50-70˚ and is positive if signal fringes are counter-clockwise rotated respect to the ghost fringes and negative (the case of the figure above) if the signal fringes are clockwise rotated.
+
+4) the last spinbox is the "weight" you can give to the rotated filter, it should remain 1.00 but in some case you can try to use 1.50 or 2.00 (play with it responsibly!).
+
+5) hit the Calculate button and (hopefully) you will see your ghost fringes disappear and enhance your signal fringes. You can see below the filtered image.
+
+![Ghost flitered image](https://raw.githubusercontent.com/iltommi/neutrino-tutorials/master/images/ghost-removed.png)
+
+Now you can proceed and analyze the visar image with the VISAR tool
 
